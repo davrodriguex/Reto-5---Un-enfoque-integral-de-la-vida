@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Póster · Simbiosis pólipo y zooxantela · Reto B</title>
+    <style>
+      :root {
+        --ink: #1a2c33;
+        --muted: #3d5560;
+        --paper: #f4f0e6;
+        --panel: #fffdf8;
+        --line: #d7cfc0;
+        --sea: #0e3c4a;
+        --sea-2: #1a5c68;
+        --alga: #1c6b56;
+        --alga-soft: #e5f3ee;
+        --coral: #a33b2b;
+        --coral-soft: #f8ebe6;
+        --sand: #e7d7b8;
+        --gold: #8a6a32;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        background: #d5ddd8;
+        color: var(--ink);
+        font-family: "Segoe UI", Calibri, sans-serif;
+      }
+
+      .toolbar {
+        position: sticky;
+        top: 0;
+        z-index: 2;
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 10px 16px;
+        background: #14343d;
+        color: #f4f0e6;
+        font-size: 14px;
+      }
+
+      .toolbar button {
+        border: 0;
+        border-radius: 8px;
+        padding: 8px 12px;
+        background: #e7d7b8;
+        color: #1a2c33;
+        font: inherit;
+        font-weight: 650;
+        cursor: pointer;
+      }
+
+      .sheet {
+        width: 1560px;
+        height: auto;
+        margin: 18px auto 28px;
+        padding: 22px 26px 16px;
+        background: var(--paper);
+        box-shadow: 0 16px 40px rgba(20, 40, 40, 0.18);
+        display: grid;
+        grid-template-rows: auto auto auto auto auto;
+        gap: 10px;
+      }
+
+      header {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 18px;
+        padding: 14px 18px 12px;
+        background: var(--sea);
+        color: #f7f3ea;
+      }
+
+      .kicker {
+        margin: 0 0 4px;
+        font-size: 12px;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: #d5ebe4;
+      }
+
+      h1 {
+        margin: 0;
+        max-width: 1180px;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 32px;
+        line-height: 1.12;
+        font-weight: 700;
+      }
+
+      .who {
+        margin: 8px 0 0;
+        font-size: 14px;
+        color: #e7f2ef;
+      }
+
+      .question {
+        align-self: stretch;
+        max-width: 280px;
+        margin: 0;
+        padding: 10px 12px;
+        border-left: 3px solid var(--sand);
+        font-size: 13px;
+        line-height: 1.35;
+      }
+
+      .intro {
+        margin: 0;
+        padding: 8px 12px;
+        background: #efe6d4;
+        font-size: 15px;
+        line-height: 1.35;
+      }
+
+      .columns {
+        min-height: 0;
+        display: grid;
+        grid-template-columns: 1.05fr 1.15fr 1.05fr;
+        gap: 10px;
+      }
+
+      section {
+        min-height: 0;
+        padding: 12px 14px 10px;
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-top: 6px solid var(--sea-2);
+      }
+
+      section.exchange { border-top-color: var(--alga); }
+      section.break { border-top-color: var(--coral); }
+
+      h2 {
+        margin: 0 0 8px;
+        font-size: 16px;
+        line-height: 1.2;
+      }
+
+      p, li { font-size: 13.5px; line-height: 1.32; }
+      p { margin: 0 0 8px; }
+      ul, ol { margin: 0; padding-left: 18px; }
+      li { margin: 0 0 5px; }
+
+      .diagram {
+        display: grid;
+        grid-template-columns: 148px 1fr;
+        gap: 8px;
+        margin: 8px 0;
+        padding: 8px;
+        background: var(--alga-soft);
+        border-radius: 8px;
+      }
+
+      .diagram svg { width: 148px; height: 132px; }
+      .diagram p { margin: 0; font-size: 12.5px; }
+
+      .trade {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        margin: 0 0 8px;
+      }
+
+      .trade article {
+        padding: 8px;
+        border-radius: 8px;
+        background: #f6f1e6;
+      }
+
+      .trade h3 {
+        margin: 0 0 4px;
+        font-size: 13px;
+      }
+
+      .trade ul { padding-left: 16px; }
+      .trade li { font-size: 12.5px; }
+
+      .steps { list-style: none; padding: 0; margin: 0; }
+      .steps li {
+        display: grid;
+        grid-template-columns: 22px 1fr;
+        gap: 8px;
+        margin: 0 0 7px;
+      }
+
+      .steps span {
+        display: grid;
+        place-items: center;
+        width: 22px;
+        height: 22px;
+        border-radius: 50%;
+        background: var(--coral);
+        color: white;
+        font-size: 12px;
+        font-weight: 700;
+      }
+
+      .states {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 6px;
+        margin-top: 8px;
+      }
+
+      .states figure {
+        margin: 0;
+        text-align: center;
+      }
+
+      .states svg { width: 100%; height: 72px; }
+      .states figcaption { font-size: 11px; line-height: 1.25; color: var(--muted); }
+
+      .close {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        gap: 12px;
+        padding: 10px 14px;
+        background: var(--sea);
+        color: #f7f3ea;
+      }
+
+      .close h2 { margin: 0 0 4px; font-size: 15px; color: var(--sand); }
+      .close p { margin: 0; font-size: 14.5px; line-height: 1.35; }
+
+      .refs h2 {
+        margin: 0 0 4px;
+        font-size: 12px;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: var(--gold);
+      }
+
+      .refs ol {
+        margin: 0;
+        padding-left: 16px;
+        columns: 2;
+        column-gap: 22px;
+      }
+
+      .refs li {
+        margin: 0 0 3px;
+        font-size: 10.5px;
+        line-height: 1.28;
+        color: var(--muted);
+        break-inside: avoid;
+      }
+
+      @media screen {
+        .sheet { zoom: 0.78; }
+      }
+
+      @media print {
+        body { background: white; }
+        .toolbar { display: none; }
+        .sheet {
+          width: 400mm;
+          height: auto;
+          margin: 0;
+          box-shadow: none;
+        }
+      }
+
+      @page { size: A3 landscape; margin: 8mm; }
+    </style>
+  </head>
+  <body>
+    <div class="toolbar">
+      <span>Póster de la pregunta 1. Para entregarlo: Ctrl+P, orientación horizontal, papel A3 y «Guardar como PDF».</span>
+      <button type="button" onclick="print()">Guardar como PDF</button>
+    </div>
+
+    <article class="sheet">
+      <header>
+        <div>
+          <p class="kicker">UNAD · Biología 201101 · Reto 5 · Pregunta 1 · Reto B</p>
+          <h1>La simbiosis celular entre el pólipo de coral y su zooxantela, y por qué el calor la rompe</h1>
+          <p class="who">Estudiante: [Tu nombre] · Arrecifes editados contra el calentamiento global</p>
+        </div>
+        <p class="question">¿Cómo funciona, a nivel celular, la relación entre el pólipo y la microalga, y por qué el estrés térmico rompe esta homeostasis?</p>
+      </header>
+
+      <p class="intro">
+        En el Pacífico, las olas de calor dejan los arrecifes blancos. Ese blanqueamiento no es un cambio de color superficial: es el colapso de un mutualismo intracelular. El pólipo y una microalga fotosintética viven uno dentro del otro, se intercambian materia y mantienen un equilibrio. Cuando el agua se calienta, ese equilibrio se pierde.
+      </p>
+
+      <div class="columns">
+        <section>
+          <h2>1. Los dos socios, dentro de la célula</h2>
+          <p>El pólipo es un cnidario. Su cuerpo tiene epidermis y gastrodermis, separadas por la mesoglea. La microalga no vive sobre el esqueleto: habita en células de la gastrodermis.</p>
+          <p>Hoy esas microalgas se clasifican en la familia Symbiodiniaceae. Durante años se agruparon en el género <em>Symbiodinium</em>. Siguen llamándose zooxantelas (LaJeunesse et al., 2018).</p>
+          <div class="diagram">
+            <svg viewBox="0 0 148 132" aria-label="Célula de la gastrodermis con una zooxantela dentro del simbiosoma">
+              <rect x="8" y="10" width="132" height="112" rx="18" fill="#f7f1e4" stroke="#1a5c68" stroke-width="3"/>
+              <circle cx="118" cy="36" r="9" fill="#f0d8c8" stroke="#8a6a32" stroke-width="2"/>
+              <text x="104" y="28" text-anchor="end" font-size="8" fill="#1a2c33">núcleo</text>
+              <ellipse cx="68" cy="74" rx="40" ry="30" fill="#dceee6" stroke="#1c6b56" stroke-width="3"/>
+              <ellipse cx="68" cy="74" rx="24" ry="18" fill="#2f8f62" stroke="#145743" stroke-width="2"/>
+              <circle cx="60" cy="70" r="4" fill="#d8f3c8"/>
+              <text x="68" y="112" text-anchor="middle" font-size="9" fill="#1c6b56">simbiosoma</text>
+            </svg>
+            <p>El pólipo reconoce a la alga, la fagocita y la retiene en un <strong>simbiosoma</strong>: un compartimento con membrana del hospedero. Ahí no la digiere. Los dos siguen vivos (Davy et al., 2012).</p>
+          </div>
+          <p>Es un mutualismo endosimbiótico. Sin esta asociación, los arrecifes no se sostendrían en aguas tropicales pobres en nutrientes (Davy et al., 2012).</p>
+        </section>
+
+        <section class="exchange">
+          <h2>2. El intercambio que mantiene la homeostasis</h2>
+          <div class="trade">
+            <article>
+              <h3>El pólipo entrega</h3>
+              <ul>
+                <li>Un nicho con luz, dentro del tejido.</li>
+                <li>CO₂ de su respiración.</li>
+                <li>Nutrientes inorgánicos, escasos en el agua.</li>
+              </ul>
+            </article>
+            <article>
+              <h3>La zooxantela entrega</h3>
+              <ul>
+                <li>Compuestos orgánicos de la fotosíntesis.</li>
+                <li>Oxígeno.</li>
+                <li>Apoyo metabólico para calcificar el esqueleto.</li>
+              </ul>
+            </article>
+          </div>
+          <svg viewBox="0 0 520 150" width="100%" height="132" aria-label="Flechas de intercambio entre pólipo y zooxantela">
+            <rect x="16" y="28" width="150" height="94" rx="12" fill="#0e3c4a"/>
+            <text x="91" y="70" text-anchor="middle" fill="#f7f3ea" font-size="16">Pólipo</text>
+            <text x="91" y="92" text-anchor="middle" fill="#d5ebe4" font-size="12">gastrodermis</text>
+            <rect x="354" y="28" width="150" height="94" rx="12" fill="#1c6b56"/>
+            <text x="429" y="70" text-anchor="middle" fill="#f7f3ea" font-size="16">Zooxantela</text>
+            <text x="429" y="92" text-anchor="middle" fill="#e5f3ee" font-size="12">en el simbiosoma</text>
+            <polygon points="176,58 330,58 330,48 360,68 330,88 330,78 176,78" fill="#c4a265"/>
+            <polygon points="344,96 190,96 190,106 160,86 190,66 190,76 344,76" fill="#7eb8a2"/>
+            <text x="260" y="22" text-anchor="middle" font-size="12" fill="#8a6a32">luz, CO₂, nutrientes</text>
+            <text x="260" y="142" text-anchor="middle" font-size="12" fill="#1c6b56">carbono orgánico y O₂</text>
+          </svg>
+          <p>La homeostasis es ese equilibrio regulado: cuántas algas hay en cada célula, cuánto carbono y cuántos nutrientes circulan, y cuánto daño se repara. El pólipo controla la biomasa del simbionte. El reciclaje de materia permite el arrecife donde el agua casi no trae alimento (Davy et al., 2012).</p>
+        </section>
+
+        <section class="break">
+          <h2>3. Por qué el calor rompe el equilibrio</h2>
+          <ol class="steps">
+            <li><span>1</span><div>El calor, a menudo con luz intensa, daña las membranas fotosintéticas del alga y también las mitocondrias.</div></li>
+            <li><span>2</span><div>La fotosíntesis averiada produce especies reactivas de oxígeno. Dañan a los dos socios y comunican el estrés (Weis, 2008).</div></li>
+            <li><span>3</span><div>El pólipo trata al simbionte comprometido como un riesgo. La alga se pierde por exocitosis, por desprendimiento de la célula hospedera o por apoptosis.</div></li>
+            <li><span>4</span><div>Sin microalgas, el tejido se transparenta y el esqueleto blanco queda a la vista. Si el calor continúa, falta el carbono de la fotosíntesis y el pólipo puede morir (Hughes et al., 2017).</div></li>
+          </ol>
+          <div class="states">
+            <figure>
+              <svg viewBox="0 0 120 72">
+                <ellipse cx="60" cy="48" rx="46" ry="16" fill="#d9c4a2"/>
+                <path d="M20 46 Q40 18 60 28 Q80 18 100 46" fill="#1f7a4a"/>
+                <circle cx="42" cy="34" r="4" fill="#8fd18a"/>
+                <circle cx="60" cy="30" r="4" fill="#8fd18a"/>
+                <circle cx="76" cy="36" r="4" fill="#8fd18a"/>
+              </svg>
+              <figcaption>Con zooxantelas: intercambio estable</figcaption>
+            </figure>
+            <figure>
+              <svg viewBox="0 0 120 72">
+                <ellipse cx="60" cy="48" rx="46" ry="16" fill="#d9c4a2"/>
+                <path d="M20 46 Q40 18 60 28 Q80 18 100 46" fill="#c47a3a"/>
+                <text x="60" y="30" text-anchor="middle" font-size="11" fill="#6b2a1a">ROS</text>
+              </svg>
+              <figcaption>Calor: daño oxidativo</figcaption>
+            </figure>
+            <figure>
+              <svg viewBox="0 0 120 72">
+                <ellipse cx="60" cy="48" rx="46" ry="16" fill="#efe6d4"/>
+                <path d="M20 46 Q40 18 60 28 Q80 18 100 46" fill="#f7f4ee" stroke="#c9bfb0"/>
+              </svg>
+              <figcaption>Blanqueamiento: la alga ya no está</figcaption>
+            </figure>
+          </div>
+        </section>
+      </div>
+
+      <div class="close">
+        <h2>4. Respuesta explícita</h2>
+        <p>La relación funciona como un mutualismo intracelular: la zooxantela vive en el simbiosoma de la gastrodermis, entrega productos de la fotosíntesis y recibe del pólipo luz, CO₂ y nutrientes. El estrés térmico rompe esa homeostasis porque daña la fotosíntesis, acumula especies reactivas de oxígeno y separa a los dos socios. El blanqueamiento es esa separación hecha visible. El esqueleto sigue en su sitio; la base energética del pólipo, no.</p>
+      </div>
+
+      <section class="refs">
+        <h2>Referencias</h2>
+        <ol>
+          <li>Davy, S. K., Allemand, D. y Weis, V. M. (2012). Cell biology of cnidarian-dinoflagellate symbiosis. <em>Microbiology and Molecular Biology Reviews, 76</em>(2), 229–261. https://doi.org/10.1128/MMBR.05014-11</li>
+          <li>Hughes, T. P., Kerry, J. T., Álvarez-Noriega, M., Álvarez-Romero, J. G., Anderson, K. D., Baird, A. H., Babcock, R. C., Beger, M., Bellwood, D. R., Berkelmans, R., Bridge, T. C., Butler, I. R., Byrne, M., Cantin, N. E., Comeau, S., Connolly, S. R., Cumming, G. S., Dalton, S. J., Diaz-Pulido, G., … Wilson, S. K. (2017). Global warming and recurrent mass bleaching of corals. <em>Nature, 543</em>(7645), 373–377. https://doi.org/10.1038/nature21707</li>
+          <li>LaJeunesse, T. C., Parkinson, J. E., Gabrielson, P. W., Jeong, H. J., Reimer, J. D., Voolstra, C. R. y Santos, S. R. (2018). Systematic revision of Symbiodiniaceae highlights the antiquity and diversity of coral endosymbionts. <em>Current Biology, 28</em>(16), 2570–2580.e6. https://doi.org/10.1016/j.cub.2018.07.008</li>
+          <li>Weis, V. M. (2008). Cellular mechanisms of cnidarian bleaching: Stress causes the collapse of symbiosis. <em>Journal of Experimental Biology, 211</em>(19), 3059–3066. https://doi.org/10.1242/jeb.009597</li>
+        </ol>
+      </section>
+    </article>
+  </body>
+</html>

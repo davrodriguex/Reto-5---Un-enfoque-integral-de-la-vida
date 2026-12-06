@@ -1,0 +1,106 @@
+GUION DEL VIDEO EXPLICATIVO
+Reto 5. Pregunta 2. Reto B: Arrecifes editados contra el calentamiento global
+Curso: Biología (201101)
+Universidad Nacional Abierta y a Distancia
+
+Pregunta que responde el video
+¿Cuáles son los mecanismos moleculares de la tecnología CRISPR utilizados para insertar el gen del extremófilo en el genoma del coral, y cómo se garantiza que la modificación se herede a las siguientes generaciones?
+
+Duración: 4 minutos justos. Cada bloque está medido para hablar claro, a unas 140 palabras por minuto, sin correr ni alargar pausas.
+Forma de entrega: video con cámara encendida durante toda la exposición y una presentación de apoyo. Publicarlo en YouTube, Drive o OneDrive con acceso sin restricciones.
+
+Cómo usar este guion
+No lo leas de corrido. La guía pide una sustentación, no una lectura textual. Ensáyalo hasta poder decir cada bloque mirando a la cámara. En las diapositivas van esquemas y palabras clave, no estos párrafos.
+
+
+DIAPOSITIVA 1. Portada
+Texto en pantalla:
+Arrecifes editados contra el calentamiento global
+¿Cómo inserta CRISPR el gen y cómo se hereda?
+Reto B. Pregunta 2. Biología 201101
+[Tu nombre]
+
+Lo que dices (0:00 a 0:29)
+Hola. Soy [tu nombre]. Respondo la pregunta de genética del Reto B. El escenario son arrecifes del Pacífico bajo olas de calor, y un consorcio que propone editar corales con CRISPR para que expresen una proteína de choque térmico de un extremófilo. La pregunta es cómo se inserta ese gen en el genoma del coral y cómo se logra que el cambio pase a las generaciones siguientes.
+
+
+DIAPOSITIVA 2. La herramienta
+Texto en pantalla:
+CRISPR-Cas9: defensa bacteriana convertida en editor
+Cas9 corta las dos cadenas
+ARN guía elige el sitio
+PAM: señal NGG
+
+Esquema: Cas9 unida a un ARN guía frente a una doble hélice. Marca la PAM y el sitio del corte.
+
+Lo que dices (0:29 a 1:06)
+CRISPR-Cas9 viene de la defensa de algunas bacterias. En el laboratorio es una tijera programable. Cas9 corta las dos hebras del ADN. El ARN guía se diseña complementario al sitio del coral que se quiere editar. Cas9 solo corta si, junto a ese sitio, hay una señal corta llamada PAM. En la Cas9 de Streptococcus pyogenes esa señal es NGG. Cuando el guía aparea y la PAM está presente, Cas9 hace un corte de doble cadena. Ese corte abre el lugar. Todavía no inserta el gen.
+
+
+DIAPOSITIVA 3. De un corte a un gen nuevo
+Texto en pantalla:
+Sin molde: unión de extremos no homólogos. Interrumpe un gen.
+Con molde: reparación dirigida por homología. Copia el gen al cromosoma.
+El molde lleva: gen de la proteína de choque térmico, promotor del coral y brazos de homología.
+
+Esquema: a la izquierda, el corte se cierra con un error pequeño. A la derecha, un ADN molde entra entre dos brazos de homología y deja el gen insertado.
+
+Lo que dices (1:06 a 2:00)
+Sin un molde, la célula suele reparar por unión de extremos no homólogos: junta las puntas y deja errores pequeños. Eso puede apagar un gen, no añadir uno. Para insertar el gen del extremófilo se entrega, junto con Cas9 y el guía, un ADN molde. Lleva la secuencia de la proteína de choque térmico, un promotor que el coral pueda leer y dos brazos iguales a los lados del corte. Así la célula puede usar la reparación dirigida por homología y copiar el gen dentro del cromosoma. Esta vía no siempre gana, así que el reto describe una propuesta, no un arrecife ya liberado. En coral, CRISPR sí se ha inyectado en cigotos para estudiar genes. Eso no equivale a soltar colonias con una proteína de extremófilo.
+
+
+DIAPOSITIVA 4. Dónde hay que hacer la edición
+Texto en pantalla:
+Editar el cigoto, antes de la primera división.
+Microinyección: Cas9, ARN guía y molde.
+Si entra en esa única célula, toda la colonia lo lleva, también los gametos.
+
+Esquema: fecundación, cigoto, microinyección, y una colonia en la que todas las células quedan marcadas.
+
+Lo que dices (2:00 a 2:38)
+La herencia depende de la célula en la que ocurra el cambio. Hay que editar el cigoto, después de la fecundación y antes de la primera división, microinyectando Cas9 armada con el guía y el molde. Si la copia del gen ocurre en esa única célula, cada mitosis reparte el cromosoma ya editado. Toda la colonia lo lleva, también las células que formarán gametos. El gen queda en el cromosoma, no pegado por fuera, y un fragmento de la colonia, que es un clon asexual, también lo conserva.
+
+
+DIAPOSITIVA 5. Qué sí se hereda y qué no queda garantizado
+Texto en pantalla:
+En el cromosoma: se replica en la mitosis y se reparte en la meiosis.
+Heterocigoto: cerca de la mitad de los gametos.
+Homocigoto: todos los gametos.
+Edición tardía: mosaicismo. La línea germinal puede quedar sin el gen.
+Comprobación: secuenciar y criar solo individuos no mosaico.
+
+Esquema: un cromosoma con el gen insertado, una meiosis y, al lado, un embrión mosaico.
+
+Lo que dices (2:38 a 3:26)
+En la reproducción sexual se hereda como cualquier alelo. Si hay un solo alelo editado, cerca de la mitad de los gametos lo recibe. Si los dos alelos lo están, lo reciben todos. El fallo posible es el mosaicismo: si se inyecta cuando el embrión ya se dividió, solo algunas células cambian y la línea germinal puede quedar sin el gen. Por eso se secuencia el sitio, se confirma la inserción y solo se reproducen individuos no mosaico. Eso garantiza que el gen pueda heredarse. No garantiza que cada hijo lo reciba, salvo en un homocigoto, ni que la proteína sola mantenga la simbiosis con las zooxantelas. Eso habría que medirlo.
+
+
+DIAPOSITIVA 6. Respuesta a la pregunta
+Texto en pantalla:
+CRISPR inserta el gen con Cas9, un ARN guía dirigido a un sitio con PAM y un molde que la célula copia por reparación dirigida por homología.
+Se hereda si el gen queda en el cromosoma del cigoto, la secuenciación descarta el mosaicismo, la mitosis lo lleva a toda la colonia y la meiosis lo reparte a la descendencia.
+
+Lo que dices (3:26 a 4:00)
+La respuesta es esta. CRISPR inserta el gen con Cas9, un ARN guía dirigido a un sitio con PAM y un molde que la célula copia por reparación dirigida por homología. La modificación se hereda cuando esa inserción ocurre en el cigoto, queda en el cromosoma y la secuenciación descarta el mosaicismo. La mitosis la lleva a toda la colonia y a sus fragmentos. La meiosis la reparte a la descendencia como un alelo más. Las referencias quedan en esta diapositiva.
+
+
+DIAPOSITIVA 7. Referencias
+Pasa a esta diapositiva al decir la última frase, cerca del minuto 3:50, y déjala hasta el minuto 4:00. No leas las fichas.
+
+Cleves, P. A., Strader, M. E., Bay, L. K., Pringle, J. R. y Matz, M. V. (2018). CRISPR/Cas9-mediated genome editing in a reef-building coral. Proceedings of the National Academy of Sciences, 115(20), 5235–5240. https://doi.org/10.1073/pnas.1722151115
+
+Doudna, J. A. y Charpentier, E. (2014). The new frontier of genome engineering with CRISPR-Cas9. Science, 346(6213), 1258096. https://doi.org/10.1126/science.1258096
+
+Forero Acosta, G. (2021). Genética: conceptos y generalidades básicas. Sello Editorial UNAD. https://doi.org/10.22490/9789586517690
+
+Hsu, P. D., Lander, E. S. y Zhang, F. (2014). Development and applications of CRISPR-Cas9 for genome engineering. Cell, 157(6), 1262–1278. https://doi.org/10.1016/j.cell.2014.05.010
+
+Jinek, M., Chylinski, K., Fonfara, I., Hauer, M., Doudna, J. A. y Charpentier, E. (2012). A programmable dual-RNA–guided DNA endonuclease in adaptive bacterial immunity. Science, 337(6096), 816–821. https://doi.org/10.1126/science.1225829
+
+van Oppen, M. J. H., Oliver, J. K., Putnam, H. M. y Gates, R. D. (2015). Building coral reef resilience through assisted evolution. Proceedings of the National Academy of Sciences, 112(8), 2307–2313. https://doi.org/10.1073/pnas.1422301112
+
+
+Antes de grabar
+Ensaya una vez con el cronómetro. El video debe terminar al minuto 4:00, cuando acabas la frase de las referencias.
+Si te pasas de 4:10, quita pausas entre diapositivas. No quites la respuesta de la diapositiva 6.
+Si te quedas por debajo de 3:50, marca un segundo el esquema del corte y el del embrión mosaico. No agregues temas nuevos.
